@@ -1,50 +1,44 @@
 # PackAG-erronka-
-# =========================
-# JAVA
-# =========================
-*.class
-*.jar
-*.war
-*.ear
+# pakAG Erronka
 
-# Carpetas de compilación
-bin/
-build/
-out/
-target/
+## Proiektuaren deskribapena
+Proiektu honen helburua pakAG enpresarentzako banaketa eta kudeaketa sistema informatiko bat garatzea da.  
+Sistema honek bi atal nagusi ditu:
 
-# =========================
-# ECLIPSE
-# =========================
-.settings/
-.project
-.classpath
+- **Kudeatzailearen aplikazioa**: Java, Swing eta JDBC erabiliz egina
+- **Banatzailearen web aplikazioa**: HTML, CSS eta JavaScript erabiliz egina
 
-# =========================
-# INTELLIJ / VS CODE
-# =========================
-.idea/
-*.iml
-.vscode/
+Gainera, sistema osoa **MySQL datu-base** batera konektatuta dago.
 
-# =========================
-# LOGS
-# =========================
-*.log
+---
 
-# =========================
-# SISTEMA
-# =========================
-.DS_Store
-Thumbs.db
+## Proiektuaren helburuak
+- Banatzaileak kudeatzea
+- Paketeak kudeatzea
+- Bidalketak esleitzea
+- Erabiltzaileen login-a egitea
+- Banaketa prozesua erraztea
 
-# =========================
-# NODE / WEB (por si acaso)
-# =========================
-node_modules/
+---
 
-# =========================
-# ARCHIVOS TEMPORALES
-# =========================
-*.tmp
-*.temp
+## Erabilitako teknologiak
+- Java
+- Swing
+- JDBC
+- MySQL
+- HTML
+- CSS
+- JavaScript
+- GitHub
+
+---
+
+## Proiektuaren egitura
+```text
+pakAG-erronka/
+├── kudeatzailea-java/
+├── banatzailea-web/
+├── database/
+├── dokumentazioa/
+├── .gitignore
+└── README.md
